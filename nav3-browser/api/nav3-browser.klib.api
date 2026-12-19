@@ -1,0 +1,75 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.cmp:nav3-browser>
+abstract interface com.anatero.cmp.nav3/BrowserHistory { // com.anatero.cmp.nav3/BrowserHistory|null[0]
+    abstract val address // com.anatero.cmp.nav3/BrowserHistory.address|{}address[0]
+        abstract fun <get-address>(): kotlin/String // com.anatero.cmp.nav3/BrowserHistory.address.<get-address>|<get-address>(){}[0]
+    abstract val state // com.anatero.cmp.nav3/BrowserHistory.state|{}state[0]
+        abstract fun <get-state>(): kotlin/String? // com.anatero.cmp.nav3/BrowserHistory.state.<get-state>|<get-state>(){}[0]
+
+    abstract fun back() // com.anatero.cmp.nav3/BrowserHistory.back|back(){}[0]
+    abstract fun onPop(kotlin/Function2<kotlin/String?, kotlin/String, kotlin/Unit>): kotlin/Function0<kotlin/Unit> // com.anatero.cmp.nav3/BrowserHistory.onPop|onPop(kotlin.Function2<kotlin.String?,kotlin.String,kotlin.Unit>){}[0]
+    abstract fun push(kotlin/String, kotlin/String) // com.anatero.cmp.nav3/BrowserHistory.push|push(kotlin.String;kotlin.String){}[0]
+    abstract fun replace(kotlin/String, kotlin/String) // com.anatero.cmp.nav3/BrowserHistory.replace|replace(kotlin.String;kotlin.String){}[0]
+}
+
+final class <#A: kotlin/Any?> com.anatero.cmp.nav3/HistorySync { // com.anatero.cmp.nav3/HistorySync|null[0]
+    constructor <init>(com.anatero.cmp.nav3/BrowserHistory, kotlin/Function1<#A, kotlin/String>, kotlin/Function1<kotlin/String, #A?>, kotlin/Function1<kotlin.collections/List<#A>, kotlin/String>, kotlin/Function1<kotlin/String, kotlin.collections/List<#A>>) // com.anatero.cmp.nav3/HistorySync.<init>|<init>(com.anatero.cmp.nav3.BrowserHistory;kotlin.Function1<1:0,kotlin.String>;kotlin.Function1<kotlin.String,1:0?>;kotlin.Function1<kotlin.collections.List<1:0>,kotlin.String>;kotlin.Function1<kotlin.String,kotlin.collections.List<1:0>>){}[0]
+
+    final fun onPop(kotlin/String?, kotlin/String): kotlin.collections/List<#A>? // com.anatero.cmp.nav3/HistorySync.onPop|onPop(kotlin.String?;kotlin.String){}[0]
+    final fun onStack(kotlin.collections/List<#A>) // com.anatero.cmp.nav3/HistorySync.onStack|onStack(kotlin.collections.List<1:0>){}[0]
+}
+
+final class com.anatero.cmp.nav3/HistoryState { // com.anatero.cmp.nav3/HistoryState|null[0]
+    constructor <init>(kotlin/Int, kotlin.collections/List<kotlin/String>) // com.anatero.cmp.nav3/HistoryState.<init>|<init>(kotlin.Int;kotlin.collections.List<kotlin.String>){}[0]
+
+    final val index // com.anatero.cmp.nav3/HistoryState.index|{}index[0]
+        final fun <get-index>(): kotlin/Int // com.anatero.cmp.nav3/HistoryState.index.<get-index>|<get-index>(){}[0]
+    final val keys // com.anatero.cmp.nav3/HistoryState.keys|{}keys[0]
+        final fun <get-keys>(): kotlin.collections/List<kotlin/String> // com.anatero.cmp.nav3/HistoryState.keys.<get-keys>|<get-keys>(){}[0]
+
+    final fun component1(): kotlin/Int // com.anatero.cmp.nav3/HistoryState.component1|component1(){}[0]
+    final fun component2(): kotlin.collections/List<kotlin/String> // com.anatero.cmp.nav3/HistoryState.component2|component2(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin.collections/List<kotlin/String> = ...): com.anatero.cmp.nav3/HistoryState // com.anatero.cmp.nav3/HistoryState.copy|copy(kotlin.Int;kotlin.collections.List<kotlin.String>){}[0]
+    final fun encode(): kotlin/String // com.anatero.cmp.nav3/HistoryState.encode|encode(){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.anatero.cmp.nav3/HistoryState.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.anatero.cmp.nav3/HistoryState.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.anatero.cmp.nav3/HistoryState.toString|toString(){}[0]
+
+    final object Companion { // com.anatero.cmp.nav3/HistoryState.Companion|null[0]
+        final fun decode(kotlin/String?): com.anatero.cmp.nav3/HistoryState? // com.anatero.cmp.nav3/HistoryState.Companion.decode|decode(kotlin.String?){}[0]
+    }
+}
+
+final val com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistoryState$stableprop // com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistoryState$stableprop|#static{}com_anatero_cmp_nav3_HistoryState$stableprop[0]
+final val com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistorySync$stableprop // com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistorySync$stableprop|#static{}com_anatero_cmp_nav3_HistorySync$stableprop[0]
+
+final fun <#A: kotlin/Any?> com.anatero.cmp.nav3/BrowserNavigation(com.anatero.cmp.nav3/BrowserHistory, kotlin.collections/List<#A>, kotlin/Boolean, kotlin/Function1<#A, kotlin/String>, kotlin/Function1<kotlin/String, #A?>, kotlin/Function1<kotlin.collections/List<#A>, kotlin/String>, kotlin/Function1<kotlin/String, kotlin.collections/List<#A>>, kotlin/Function1<kotlin.collections/List<#A>, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int) // com.anatero.cmp.nav3/BrowserNavigation|BrowserNavigation(com.anatero.cmp.nav3.BrowserHistory;kotlin.collections.List<0:0>;kotlin.Boolean;kotlin.Function1<0:0,kotlin.String>;kotlin.Function1<kotlin.String,0:0?>;kotlin.Function1<kotlin.collections.List<0:0>,kotlin.String>;kotlin.Function1<kotlin.String,kotlin.collections.List<0:0>>;kotlin.Function1<kotlin.collections.List<0:0>,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistoryState$stableprop_getter(): kotlin/Int // com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistoryState$stableprop_getter|com_anatero_cmp_nav3_HistoryState$stableprop_getter(){}[0]
+final fun com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistorySync$stableprop_getter(): kotlin/Int // com.anatero.cmp.nav3/com_anatero_cmp_nav3_HistorySync$stableprop_getter|com_anatero_cmp_nav3_HistorySync$stableprop_getter(){}[0]
+
+// Targets: [wasmJs]
+final class com.anatero.cmp.nav3/WindowHistory : com.anatero.cmp.nav3/BrowserHistory { // com.anatero.cmp.nav3/WindowHistory|null[0]
+    constructor <init>() // com.anatero.cmp.nav3/WindowHistory.<init>|<init>(){}[0]
+
+    final val address // com.anatero.cmp.nav3/WindowHistory.address|{}address[0]
+        final fun <get-address>(): kotlin/String // com.anatero.cmp.nav3/WindowHistory.address.<get-address>|<get-address>(){}[0]
+    final val state // com.anatero.cmp.nav3/WindowHistory.state|{}state[0]
+        final fun <get-state>(): kotlin/String? // com.anatero.cmp.nav3/WindowHistory.state.<get-state>|<get-state>(){}[0]
+
+    final fun back() // com.anatero.cmp.nav3/WindowHistory.back|back(){}[0]
+    final fun onPop(kotlin/Function2<kotlin/String?, kotlin/String, kotlin/Unit>): kotlin/Function0<kotlin/Unit> // com.anatero.cmp.nav3/WindowHistory.onPop|onPop(kotlin.Function2<kotlin.String?,kotlin.String,kotlin.Unit>){}[0]
+    final fun push(kotlin/String, kotlin/String) // com.anatero.cmp.nav3/WindowHistory.push|push(kotlin.String;kotlin.String){}[0]
+    final fun replace(kotlin/String, kotlin/String) // com.anatero.cmp.nav3/WindowHistory.replace|replace(kotlin.String;kotlin.String){}[0]
+}
+
+// Targets: [wasmJs]
+final val com.anatero.cmp.nav3/com_anatero_cmp_nav3_WindowHistory$stableprop // com.anatero.cmp.nav3/com_anatero_cmp_nav3_WindowHistory$stableprop|#static{}com_anatero_cmp_nav3_WindowHistory$stableprop[0]
+
+// Targets: [wasmJs]
+final fun com.anatero.cmp.nav3/com_anatero_cmp_nav3_WindowHistory$stableprop_getter(): kotlin/Int // com.anatero.cmp.nav3/com_anatero_cmp_nav3_WindowHistory$stableprop_getter|com_anatero_cmp_nav3_WindowHistory$stableprop_getter(){}[0]

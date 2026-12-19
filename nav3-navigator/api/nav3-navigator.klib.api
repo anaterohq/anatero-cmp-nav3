@@ -1,0 +1,36 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.cmp:nav3-navigator>
+abstract interface com.anatero.cmp.nav3/AppNavKey : androidx.navigation3.runtime/NavKey { // com.anatero.cmp.nav3/AppNavKey|null[0]
+    open val requiresLogin // com.anatero.cmp.nav3/AppNavKey.requiresLogin|{}requiresLogin[0]
+        open fun <get-requiresLogin>(): kotlin/Boolean // com.anatero.cmp.nav3/AppNavKey.requiresLogin.<get-requiresLogin>|<get-requiresLogin>(){}[0]
+}
+
+final class <#A: androidx.navigation3.runtime/NavKey> com.anatero.cmp.nav3/Navigator { // com.anatero.cmp.nav3/Navigator|null[0]
+    constructor <init>(androidx.navigation3.runtime/NavBackStack<#A>, #A, kotlin/Function0<kotlin/Boolean>, kotlin/Function1<#A, kotlin/Boolean> = ...) // com.anatero.cmp.nav3/Navigator.<init>|<init>(androidx.navigation3.runtime.NavBackStack<1:0>;1:0;kotlin.Function0<kotlin.Boolean>;kotlin.Function1<1:0,kotlin.Boolean>){}[0]
+
+    final var redirectToKey // com.anatero.cmp.nav3/Navigator.redirectToKey|{}redirectToKey[0]
+        final fun <get-redirectToKey>(): #A? // com.anatero.cmp.nav3/Navigator.redirectToKey.<get-redirectToKey>|<get-redirectToKey>(){}[0]
+
+    final fun back() // com.anatero.cmp.nav3/Navigator.back|back(){}[0]
+    final fun backStack(): androidx.navigation3.runtime/NavBackStack<#A> // com.anatero.cmp.nav3/Navigator.backStack|backStack(){}[0]
+    final fun lastOrNull(): #A? // com.anatero.cmp.nav3/Navigator.lastOrNull|lastOrNull(){}[0]
+    final fun navigate(#A) // com.anatero.cmp.nav3/Navigator.navigate|navigate(1:0){}[0]
+    final fun onLoginSuccess(kotlin/Function1<#A?, kotlin.collections/List<#A>>) // com.anatero.cmp.nav3/Navigator.onLoginSuccess|onLoginSuccess(kotlin.Function1<1:0?,kotlin.collections.List<1:0>>){}[0]
+    final fun onLogout() // com.anatero.cmp.nav3/Navigator.onLogout|onLogout(){}[0]
+    final fun popTo(#A) // com.anatero.cmp.nav3/Navigator.popTo|popTo(1:0){}[0]
+    final fun reset(kotlin.collections/List<#A>) // com.anatero.cmp.nav3/Navigator.reset|reset(kotlin.collections.List<1:0>){}[0]
+    final fun reset(kotlin/Array<out #A>...) // com.anatero.cmp.nav3/Navigator.reset|reset(kotlin.Array<out|1:0>...){}[0]
+    final fun toList(): kotlin.collections/List<#A> // com.anatero.cmp.nav3/Navigator.toList|toList(){}[0]
+}
+
+final val com.anatero.cmp.nav3/com_anatero_cmp_nav3_Navigator$stableprop // com.anatero.cmp.nav3/com_anatero_cmp_nav3_Navigator$stableprop|#static{}com_anatero_cmp_nav3_Navigator$stableprop[0]
+
+final fun <#A: androidx.navigation3.runtime/NavKey> com.anatero.cmp.nav3/rememberNavBackStack(kotlin/Array<out #A>..., androidx.compose.runtime/Composer?, kotlin/Int): androidx.navigation3.runtime/NavBackStack<#A> // com.anatero.cmp.nav3/rememberNavBackStack|rememberNavBackStack(kotlin.Array<out|0:0>...;androidx.compose.runtime.Composer?;kotlin.Int){0§<androidx.navigation3.runtime.NavKey>}[0]
+final fun <#A: androidx.navigation3.runtime/NavKey> com.anatero.cmp.nav3/rememberNavigator(androidx.navigation3.runtime/NavBackStack<#A>, #A, kotlin/Function0<kotlin/Boolean>, androidx.compose.runtime/Composer?, kotlin/Int): com.anatero.cmp.nav3/Navigator<#A> // com.anatero.cmp.nav3/rememberNavigator|rememberNavigator(androidx.navigation3.runtime.NavBackStack<0:0>;0:0;kotlin.Function0<kotlin.Boolean>;androidx.compose.runtime.Composer?;kotlin.Int){0§<androidx.navigation3.runtime.NavKey>}[0]
+final fun com.anatero.cmp.nav3/com_anatero_cmp_nav3_Navigator$stableprop_getter(): kotlin/Int // com.anatero.cmp.nav3/com_anatero_cmp_nav3_Navigator$stableprop_getter|com_anatero_cmp_nav3_Navigator$stableprop_getter(){}[0]

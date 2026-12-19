@@ -1,0 +1,33 @@
+public abstract interface class com/anatero/cmp/nav3/AppNavKey : androidx/navigation3/runtime/NavKey {
+	public fun getRequiresLogin ()Z
+}
+
+public final class com/anatero/cmp/nav3/AppNavKey$DefaultImpls {
+	public static fun getRequiresLogin (Lcom/anatero/cmp/nav3/AppNavKey;)Z
+}
+
+public final class com/anatero/cmp/nav3/Navigator {
+	public static final field $stable I
+	public fun <init> (Landroidx/navigation3/runtime/NavBackStack;Landroidx/navigation3/runtime/NavKey;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V
+	public synthetic fun <init> (Landroidx/navigation3/runtime/NavBackStack;Landroidx/navigation3/runtime/NavKey;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun back ()V
+	public final fun backStack ()Landroidx/navigation3/runtime/NavBackStack;
+	public final fun getRedirectToKey ()Landroidx/navigation3/runtime/NavKey;
+	public final fun lastOrNull ()Landroidx/navigation3/runtime/NavKey;
+	public final fun navigate (Landroidx/navigation3/runtime/NavKey;)V
+	public final fun onLoginSuccess (Lkotlin/jvm/functions/Function1;)V
+	public final fun onLogout ()V
+	public final fun popTo (Landroidx/navigation3/runtime/NavKey;)V
+	public final fun reset (Ljava/util/List;)V
+	public final fun reset ([Landroidx/navigation3/runtime/NavKey;)V
+	public final fun toList ()Ljava/util/List;
+}
+
+public final class com/anatero/cmp/nav3/RememberNavBackStack_nonAndroidKt {
+	public static final fun rememberNavBackStack ([Landroidx/navigation3/runtime/NavKey;Landroidx/compose/runtime/Composer;I)Landroidx/navigation3/runtime/NavBackStack;
+}
+
+public final class com/anatero/cmp/nav3/RememberNavigatorKt {
+	public static final fun rememberNavigator (Landroidx/navigation3/runtime/NavBackStack;Landroidx/navigation3/runtime/NavKey;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;I)Lcom/anatero/cmp/nav3/Navigator;
+}
+
